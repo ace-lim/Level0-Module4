@@ -12,7 +12,7 @@ import processing.core.PImage;
  * 
  * 2. Declare a variable for the image:
  *    PImage face;
- * 
+ * 	
  * 3. In your setup() method, import your image using the following code:
  *    face = loadImage("face.jpg");
  * 
@@ -49,15 +49,19 @@ public class GooglyEyes extends PApplet {
     
     @Override
     public void setup() {
-
+    	face=loadImage("image.jpeg");
+    	resize(face);
     }
 
-    @Override
+	}
+
+	@Override
     public void draw() {
 
     }
 
     static public void main(String[] args) {
         PApplet.main(GooglyEyes.class.getName());
+       
     }
 }

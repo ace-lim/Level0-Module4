@@ -42,6 +42,10 @@ public class WheresWaldo extends PApplet {
     static final int HEIGHT = 400;
 
     PImage waldo;
+    int x=385;
+    int y=277;
+    int x2=401;
+    int y2=206;
 
     @Override
     public void settings() {
@@ -50,13 +54,34 @@ public class WheresWaldo extends PApplet {
 
     @Override
     public void setup() {
+        waldo=loadImage("waldo.jpg");
+        waldo.resize(600,400);
+        background(waldo);
         
     }
 
-    @Override
+    
+		
+	
+
+	@Override
     public void draw() {
-        
-    }
+		println("X: " + mouseX + " Y: " + mouseY);
+
+		if (mousePressed) {
+		if(x<=mouseX&&mouseX>=x2&&mouseY<=y&&mouseY>=y2) {
+			playWhoohoo();
+		}
+		else {
+			playDoh();
+		}
+		
+		
+		}
+			
+		}
+		
+    
 
     static public void main(String[] args) {
         PApplet.main(WheresWaldo.class.getName());

@@ -15,19 +15,36 @@ public class RedSquare {
 	
 	public static void main(String[] args) {
 		
-		boolean isRed = false;
+		boolean isRed = true;
 		boolean isSquare = true;
 		
 		// The && shown here means that both booleans must be true for the 
 		// entire if statement to be true. It is referred to as the "and"
 		// operator. 
+		
+			
 		if(isRed && isSquare) {
 			drawRedSquare();
+		}
+		else if(!isRed&&isSquare){
+			drawBlueSquare();
+		}
+		else if(isRed&&!isSquare) {
+			drawRedTriangle();
+		}
+		else if(!isRed&&!isSquare) {
+			drawBlueTriangle();
 		}
 		else {
             JOptionPane.showMessageDialog(null, "No shape was drawn!");
         }
 		
+		if(drewRedSquare||drewBlueSquare) {
+			System.out.println("u drew square");
+		}
+		if(drewRedTriangle||drewBlueTriangle) {
+			System.out.println("u drew triangle");
+		}
 		// 1. Run the program and notice no shape is drawn.
 		
 		// 2. Initialize isRed to true instead of false and run the program 
